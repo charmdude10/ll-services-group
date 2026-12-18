@@ -139,7 +139,7 @@ function BookingForm() {
       `Event type: ${data.eventType}`,
       `What do you need?: ${data.message || "Not provided"}`,
     ].join("\n");
-    const mailto = `mailto:eventrentals@llservicegroup.co.uk?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    const mailto = `mailto:eventrentals@llservicesgroup.co.uk?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 
     window.location.href = mailto;
     toast.info("Your email app should open with the request details.", {
